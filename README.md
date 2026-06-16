@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fitlane
 
 Micro-SaaS for freelance fitness trainers. A trainer adds a client's stats, the
@@ -99,3 +100,4 @@ If the raw query returns data, fix the **policy**, not the UI.
 - **Public client link** (`/p/[token]`) is the one RLS exception: a dedicated server
   route using the service-role key, scoped to a single `access_token`, returning only
   that client's active plan.
+
